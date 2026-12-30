@@ -1,64 +1,52 @@
 # Freelancer Marketplace
 
-A PHP/MySQL starter marketplace application where clients can post jobs and freelancers can submit proposals.
+> Freelancer Marketplace — sample project by Alan Teh (MyAlanteh)
 
-## Features
+## Overview
 
-- Client and freelancer user roles
-- Job listing page
-- Job posting form
-- Proposal submission form
-- Simple dashboard
-- MySQL database schema
-- Responsive HTML/CSS layout
-- Clean beginner-friendly PHP structure
+Freelancer Marketplace — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical PHP, MySQL work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-## Technologies Used
+## What is inside
 
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
+| File / folder | Purpose |
+| --- | --- |
+| `.gitignore` | Git ignore rules |
+| `LICENSE` | Licence |
+| `assets` | Images and static assets |
+| `config` | Project file |
+| `dashboard.php` | Project file |
+| `database.sql` | Database schema and seed data |
+| `includes` | Project file |
+| `index.php` | Main entry point |
+| `jobs.php` | Project file |
+| `login.php` | Project file |
+| `logout.php` | Project file |
+| `post-job.php` | Project file |
+| `proposal.php` | Project file |
+| `register.php` | Project file |
 
-## Installation
+## Tech stack
 
-1. Copy the project folder into your local server directory, for example:
-   - XAMPP: `htdocs/freelancer-marketplace`
-   - Laragon: `www/freelancer-marketplace`
+`PHP`, `MySQL`
 
-2. Create a MySQL database:
+## Getting started
 
-```sql
-CREATE DATABASE freelancer_marketplace;
-```
+Upload the PHP files to a PHP 8+ host or include the plugin/theme folder in your WordPress installation as its README instructs.
 
-3. Import:
+## Notes
 
-```text
-database.sql
-```
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
 
-4. Update database settings in:
+## About the developer
 
-```text
-config/database.php
-```
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
 
-5. Open in browser:
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
 
-```text
-http://localhost/freelancer-marketplace
-```
+## Licence
 
-## Demo Login
-
-You can create your own users from the register page after importing the database.
-
-## Project Purpose
-
-This project is designed as a GitHub portfolio project for PHP web development, CRUD operations, database handling, and marketplace-style application structure.
-
-## Author
-
-Alan Teh
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
